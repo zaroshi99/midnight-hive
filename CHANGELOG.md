@@ -4,3 +4,4 @@
 - 2025-07-08: update README with setup instructions
 - 2025-07-08: refactor contract for gas efficiency
 - 2025-07-09: add collection config
+- 2025-07-09: wire up wallet connect
