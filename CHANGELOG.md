@@ -5,3 +5,4 @@
 - 2025-07-08: refactor contract for gas efficiency
 - 2025-07-09: add collection config
 - 2025-07-09: wire up wallet connect
+- 2025-07-12: add batch mint support
