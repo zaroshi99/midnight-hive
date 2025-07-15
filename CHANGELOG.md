@@ -8,3 +8,4 @@
 - 2025-07-12: add batch mint support
 - 2025-07-12: add opensea metadata fields
 - 2025-07-12: add initial project scaffold
+- 2025-07-15: add whitelist merkle verification
