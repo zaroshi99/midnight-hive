@@ -11,3 +11,4 @@
 - 2025-07-15: add whitelist merkle verification
 - 2025-07-15: add whitelist merkle verification
 - 2025-07-18: wire up wallet connect
+- 2025-07-19: add security notes
