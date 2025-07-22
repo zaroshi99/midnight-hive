@@ -14,3 +14,4 @@
 - 2025-07-19: add security notes
 - 2025-07-21: fix royalty calculation
 - 2025-07-21: add opensea metadata fields
+- 2025-07-22: add initial project scaffold
