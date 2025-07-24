@@ -19,3 +19,4 @@
 - 2025-07-23: add batch mint support
 - 2025-07-23: add tests for the allowlist
 - 2025-07-24: update contract compiler
+- 2025-07-24: update contract compiler
