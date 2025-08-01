@@ -21,3 +21,4 @@
 - 2025-07-24: update contract compiler
 - 2025-07-24: update contract compiler
 - 2025-07-30: update license headers
+- 2025-08-01: add opensea metadata fields
