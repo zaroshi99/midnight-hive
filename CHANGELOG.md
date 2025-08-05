@@ -26,3 +26,4 @@
 - 2025-08-02: fix royalty calculation
 - 2025-08-05: optimize tokenURI loop
 - 2025-08-05: add events for tracking
+- 2025-08-05: add metadata generation script
