@@ -24,3 +24,4 @@
 - 2025-08-01: add opensea metadata fields
 - 2025-08-02: optimize tokenURI loop
 - 2025-08-02: fix royalty calculation
+- 2025-08-05: optimize tokenURI loop
