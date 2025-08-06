@@ -27,3 +27,4 @@
 - 2025-08-05: optimize tokenURI loop
 - 2025-08-05: add events for tracking
 - 2025-08-05: add metadata generation script
+- 2025-08-06: improve error handling in deploy script
