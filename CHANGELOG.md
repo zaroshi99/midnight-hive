@@ -28,3 +28,4 @@
 - 2025-08-05: add events for tracking
 - 2025-08-05: add metadata generation script
 - 2025-08-06: improve error handling in deploy script
+- 2025-08-06: add initial project scaffold
