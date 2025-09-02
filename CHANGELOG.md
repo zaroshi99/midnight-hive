@@ -33,3 +33,4 @@
 - 2025-08-08: update contract compiler
 - 2025-08-11: add metadata generation script
 - 2025-09-02: add metadata generation script
+- 2025-09-02: add opensea metadata fields
