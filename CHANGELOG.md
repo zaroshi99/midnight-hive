@@ -36,3 +36,4 @@
 - 2025-09-02: add opensea metadata fields
 - 2025-09-04: refactor contract for gas efficiency
 - 2025-09-09: update license headers
+- 2025-09-09: configure hardhat network
