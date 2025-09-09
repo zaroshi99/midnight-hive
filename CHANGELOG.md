@@ -35,3 +35,4 @@
 - 2025-09-02: add metadata generation script
 - 2025-09-02: add opensea metadata fields
 - 2025-09-04: refactor contract for gas efficiency
+- 2025-09-09: update license headers
