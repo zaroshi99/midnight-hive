@@ -37,3 +37,4 @@
 - 2025-09-04: refactor contract for gas efficiency
 - 2025-09-09: update license headers
 - 2025-09-09: configure hardhat network
+- 2025-09-10: update README with setup instructions
