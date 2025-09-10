@@ -39,3 +39,4 @@
 - 2025-09-09: configure hardhat network
 - 2025-09-10: update README with setup instructions
 - 2025-09-10: update contract compiler
+- 2025-09-10: wire up wallet connect
