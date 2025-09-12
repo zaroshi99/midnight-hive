@@ -40,3 +40,4 @@
 - 2025-09-10: update README with setup instructions
 - 2025-09-10: update contract compiler
 - 2025-09-10: wire up wallet connect
+- 2025-09-12: add security notes
