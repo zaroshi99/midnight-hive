@@ -41,3 +41,4 @@
 - 2025-09-10: update contract compiler
 - 2025-09-10: wire up wallet connect
 - 2025-09-12: add security notes
+- 2025-09-13: fix nonce handling in mint
