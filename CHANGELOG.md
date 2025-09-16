@@ -42,3 +42,4 @@
 - 2025-09-10: wire up wallet connect
 - 2025-09-12: add security notes
 - 2025-09-13: fix nonce handling in mint
+- 2025-09-16: improve error handling in deploy script
