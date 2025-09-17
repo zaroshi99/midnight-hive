@@ -44,3 +44,4 @@
 - 2025-09-13: fix nonce handling in mint
 - 2025-09-16: improve error handling in deploy script
 - 2025-09-16: bump dependency versions
+- 2025-09-17: add security notes
