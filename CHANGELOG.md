@@ -46,3 +46,4 @@
 - 2025-09-16: bump dependency versions
 - 2025-09-17: add security notes
 - 2025-09-18: add CI workflow
+- 2025-09-18: add CI workflow
