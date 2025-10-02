@@ -50,3 +50,4 @@
 - 2025-09-22: add whitelist merkle verification
 - 2025-09-22: refactor contract for gas efficiency
 - 2025-09-22: add initial project scaffold
+- 2025-10-02: add .env.example
