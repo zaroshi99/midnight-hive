@@ -52,3 +52,4 @@
 - 2025-09-22: add initial project scaffold
 - 2025-10-02: add .env.example
 - 2025-10-03: add metadata generation script
+- 2025-10-03: update contract compiler
