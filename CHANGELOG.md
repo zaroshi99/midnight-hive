@@ -53,3 +53,4 @@
 - 2025-10-02: add .env.example
 - 2025-10-03: add metadata generation script
 - 2025-10-03: update contract compiler
+- 2025-10-03: add opensea metadata fields
