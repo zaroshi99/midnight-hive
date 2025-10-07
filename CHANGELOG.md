@@ -56,3 +56,4 @@
 - 2025-10-03: add opensea metadata fields
 - 2025-10-07: add CI workflow
 - 2025-10-07: configure hardhat network
+- 2025-10-07: update contract compiler
