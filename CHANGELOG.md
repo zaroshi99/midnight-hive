@@ -57,3 +57,4 @@
 - 2025-10-07: add CI workflow
 - 2025-10-07: configure hardhat network
 - 2025-10-07: update contract compiler
+- 2025-10-08: configure hardhat network
