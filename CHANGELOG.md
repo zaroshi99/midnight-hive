@@ -59,3 +59,4 @@
 - 2025-10-07: update contract compiler
 - 2025-10-08: configure hardhat network
 - 2025-10-08: style landing page
+- 2025-10-10: fix mint logic edge case
